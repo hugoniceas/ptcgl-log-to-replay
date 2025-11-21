@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "ptcgl-log-to-replay",
   "private": true,
   "scripts": {
     "build": "turbo run build",
